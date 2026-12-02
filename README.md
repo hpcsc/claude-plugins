@@ -12,12 +12,10 @@ The plugins of hpcsc for Claude Code. This repository holds only the marketplace
 In Claude Code:
 
 ```
-/plugin marketplace add git@personal.github.com:hpcsc/claude-plugins.git
+/plugin marketplace add hpcsc/claude-plugins
 /plugin install step-diagrams@hpcsc
 /plugin install layer-diagrams@hpcsc
 ```
-
-The repositories are private, so each address uses the SSH host `personal.github.com`. `~/.ssh/config` connects this host to github.com with the SSH key of hpcsc. Without it, git chooses the key by folder, with `includeIf` in `~/.gitconfig`. Claude Code clones each plugin into `~/.claude/plugins`, which is not one of those folders, so git uses the default key, and GitHub answers "Repository not found". A machine that does not have the `personal.github.com` host in `~/.ssh/config` cannot install these plugins.
 
 ## Update
 
@@ -39,5 +37,5 @@ claude --plugin-dir ~/Personal/Code/step-diagrams
 ## Add a plugin
 
 1. In the repository of the plugin, add `.claude-plugin/plugin.json` and `skills/<name>/SKILL.md`. A skill finds the files of its repository at `${CLAUDE_PLUGIN_ROOT}`.
-2. Add an entry to `plugins` in `.claude-plugin/marketplace.json`. Give it `"source": { "source": "url", "url": "git@personal.github.com:hpcsc/<repository>.git" }`.
+2. Add an entry to `plugins` in `.claude-plugin/marketplace.json`. Give it `"source": { "source": "url", "url": "https://github.com/hpcsc/<repository>.git" }`.
 3. Run `claude plugin validate .claude-plugin/marketplace.json`.

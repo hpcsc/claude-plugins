@@ -6,12 +6,12 @@
   "plugins": [
     {
       "name": "step-diagrams",
-      "source": { "source": "url", "url": "git@personal.github.com:hpcsc/step-diagrams.git" },
+      "source": { "source": "url", "url": "https://github.com/hpcsc/step-diagrams.git" },
       "description": "Diagrams that play step by step: boxes, arrows and moving dots, built from plain data into one HTML file."
     },
     {
       "name": "layer-diagrams",
-      "source": { "source": "url", "url": "git@personal.github.com:hpcsc/layer-diagrams.git" },
+      "source": { "source": "url", "url": "https://github.com/hpcsc/layer-diagrams.git" },
       "description": "Draw the layers of some code as an interactive map, and check that every import points down a layer."
     }
   ]

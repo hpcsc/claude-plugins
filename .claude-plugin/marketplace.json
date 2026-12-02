@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "hpcsc",
+  "owner": { "name": "hpcsc" },
+  "metadata": { "description": "The Claude Code plugins of hpcsc. Each plugin lives in its own repository." },
+  "plugins": [
+    {
+      "name": "step-diagrams",
+      "source": { "source": "url", "url": "git@personal.github.com:hpcsc/step-diagrams.git" },
+      "description": "Diagrams that play step by step: boxes, arrows and moving dots, built from plain data into one HTML file."
+    },
+    {
+      "name": "layer-diagrams",
+      "source": { "source": "url", "url": "git@personal.github.com:hpcsc/layer-diagrams.git" },
+      "description": "Draw the layers of some code as an interactive map, and check that every import points down a layer."
+    }
+  ]
+}
